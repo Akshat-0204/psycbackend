@@ -1,0 +1,1 @@
+{"root":["./src/constants.ts","./src/index.ts","./src/prompts.ts","./src/stripindents.ts","./src/defaultprompts/node.ts","./src/defaultprompts/react.ts"],"version":"5.9.3"}
